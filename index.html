@@ -7,7 +7,6 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
     <link rel="stylesheet" href="estilos.css">
-     <script src="tema.js"></script>
 </head>
 <body>
 
@@ -18,6 +17,7 @@
             <a class="enlace-menu activo" href="index.html"><span class="material-symbols-outlined">store</span> Inicio</a>
             <a class="enlace-menu" href="productos.html"><span class="material-symbols-outlined">shopping_bag</span> Productos</a>
             <a class="enlace-menu" href="especialidades.html"><span class="material-symbols-outlined">favorite</span> Especialidades</a>
+            <a class="enlace-menu" href="galeria.html"><span class="material-symbols-outlined">photo_library</span> Galería</a>
             <a class="enlace-menu" href="horarios.html"><span class="material-symbols-outlined">schedule</span> Horarios</a>
             <a class="enlace-menu" href="contacto.html"><span class="material-symbols-outlined">mail</span> Contacto</a>
             <button class="boton-tema" id="boton-tema">🌙 Modo oscuro</button>
@@ -27,10 +27,18 @@
     <main class="contenedor">
 
         <section>
+            <figure class="imagen-portada">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Belgian_chocolates_assortment.JPG?width=1000" alt="Surtido de bombones belgas" loading="lazy">
+                <figcaption class="credito">Foto: BrokenSphere · CC BY-SA 3.0 · <a class="enlace" href="https://commons.wikimedia.org/wiki/File:Belgian_chocolates_assortment.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
+            </figure>
+        </section>
+
+        <section>
             <h2><span class="material-symbols-outlined">star</span> Bienvenido a El Horno Dorado</h2>
             <p class="intro">En El Horno Dorado mantenemos la tradición artesanal utilizando ingredientes 100% naturales. Cada mañana amasamos, fermentamos y horneamos nuestros panes y dulces para que lleguen calientes a tu mesa.</p>
-            <p>Descubre nuestros <a class="enlace" href="productos.html">productos</a>, conoce nuestras <a class="enlace" href="especialidades.html">especialidades</a>, consulta los <a class="enlace" href="horarios.html">horarios</a> o <a class="enlace" href="contacto.html">haz tu pedido</a>. ¡Y no te pierdas nuestros <a class="enlace" href="productos.html#cupones">cupones de descuento</a>!</p>
+            <p>Descubre nuestros <a class="enlace" href="productos.html">productos</a>, conoce nuestras <a class="enlace" href="especialidades.html">especialidades</a>, mira la <a class="enlace" href="galeria.html">galería</a>, consulta los <a class="enlace" href="horarios.html">horarios</a> o <a class="enlace" href="contacto.html">haz tu pedido</a>. ¡Y no te pierdas nuestros <a class="enlace" href="productos.html#cupones">cupones de descuento</a>!</p>
         </section>
+
 
         <section>
             <h2>Nuestras Cualidades</h2>
@@ -47,6 +55,6 @@
         <p>&copy; 2026 Panadería El Horno Dorado - Todos los derechos reservados.</p>
     </footer>
 
-   
+    <script src="tema.js"></script>
 </body>
 </html>
